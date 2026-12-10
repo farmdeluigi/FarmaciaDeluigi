@@ -3,7 +3,7 @@
   display: grid !important;
   grid-template-columns: 180px 1fr !important;
   grid-template-rows: auto auto !important;
-  column-gap: 1rem !important;
+  column-gap: 0.48rem !important; /* distance between card image (teaser) and card body (title + excerpt) */
   padding-bottom: 0 !important;
 }
 
@@ -41,6 +41,7 @@
   grid-row: 2 !important;
   margin-top: 0 !important;
   margin-right: 0.28rem;
+  margin-left: 0.48rem;
   margin-bottom: 0.28rem !important;
   align-self: start !important;
 }
