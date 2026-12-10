@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Green-Beige skin
+   ========================================================================== */
+
+/* === Colors === */
+$background-color:         #f3eee5 !default;
+$code-background-color:    #ece5d8 !default;
+$code-background-color-dark: #ece5d8 !default;
+$text-color:               #2b2a26 !default;
+$muted-text-color:         #5f5c53 !default;
+$border-color:             #e2dbcc !default;
+$form-background-color:    #ffffff !default;
+$footer-background-color:  #ece5d8 !default;
+
+$primary-color:            #1e711e !default;
+$success-color:            #36a436 !default;
+$warning-color:            #c5810d !default;
+$danger-color:             #a7252d !default;
+$info-color:               #28639f !default;
+$focus-color:              #2d8a2d !default;
+$active-color:             mix(#fff, $primary-color, 80%) !default;
+
+$yiq-contrasted-dark-default: $text-color !default;
+$yiq-contrasted-light-default: #ffffff !default;
+$yiq-contrasted-threshold: 175 !default;
+
+/* === Links === */
+$link-color:               $primary-color !default;
+$link-color-hover:         #155115 !default;
+$link-color-visited:       mix(#fff, $primary-color, 20%) !default;
+$masthead-link-color:      #5f5c53 !default;
+$masthead-link-color-hover:$primary-color !default;
+$navicon-link-color-hover: mix(#fff, $primary-color, 75%) !default;
+
+/* === Notices === */
+$notice-background-mix:    80% !default;
+$code-notice-background-mix: 90% !default;
+
+/* === Navigation === */
+$navicon-link-color:       #2b2a26 !default;
+$nav-icon-color:           #5f5c53 !default;
+$nav-text-color:           #2b2a26 !default;
+$nav-title-color:          #2b2a26 !default;
+$nav-title-color-hover:    $primary-color !default;
+$nav-external-icon-color:  #2d8a2d !default;
+
+/* === Buttons === */
+$btn-primary-bg:           #2d8a2d !default;
+$btn-primary-fg:           #ffffff !default;
+$btn-primary-border-color: #2d8a2d !default;
+$btn-primary-bg-hover:     $primary-color !default;
+$btn-primary-fg-hover:     #ffffff !default;
+$btn-primary-border-color-hover: $primary-color !default;
+
+/* === Search === */
+$search-button-color:      #5f5c53 !default;
+$search-button-hover-color:$primary-color !default;
+
+/* === Progress bar === */
+$progress-bar-color:       #47c247 !default;
+
+/* === Syntax highlighting (base16) === */
+$base00: #2b2a26 !default;
+$base01: #3d3c36 !default;
+$base02: #5f5c53 !default;
+$base03: #8a8578 !default;
+$base04: #b8b2a4 !default;
+$base05: #ece7dc !default;
+$base06: #f4f0e6 !default;
+$base07: #faf7f2 !default;
+$base08: #c52b35 !default;
+$base09: #e76813 !default;
+$base0a: #eb9a0f !default;
+$base0b: #36a436 !default;
+$base0c: #3ea395 !default;
+$base0d: #2f75bc !default;
+$base0e: #7246a4 !default;
+$base0f: #c15710 !default;
+
+/* Navigation Bar */
+/*
+.masthead {
+  background-color: mix(#000, $background-color, 10%) !important;
+}
+*/
+
+/* Make nested nav elements transparent so the bgcolor shows through */
+.masthead__inner-wrap {
+  background-color: transparent !important;
+}
+
+.greedy-nav {
+  background-color: transparent !important;
+}
+
+/* White nav text */
+/*
+.site-title,
+.site-logo,
+.masthead__menu-item a,
+.search__toggle,
+.greedy-nav__toggle {
+  color: #fff !important;
+} 
+*/
