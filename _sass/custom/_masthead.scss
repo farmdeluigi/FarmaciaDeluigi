@@ -1,0 +1,30 @@
+/* === Masthead === */
+.masthead {
+  background-color: #4a704a !important;
+  border-bottom: none !important;
+}
+
+.masthead__inner-wrap {
+  background-color: transparent !important;
+}
+
+.greedy-nav {
+  background-color: transparent !important;
+}
+
+.site-title,
+.site-logo,
+.masthead__menu-item a,
+.search__toggle,
+.greedy-nav__toggle {
+  color: $base06 !important;
+}
+
+.masthead__menu-item a:hover,
+.search__toggle:hover,
+.greedy-nav__toggle:hover,
+.site-title:hover,
+.site-logo:hover {
+  color: $tertiary-color !important;
+  border-bottom-color: $tertiary-color !important;
+}

@@ -10,7 +10,7 @@ search: false
 // Theme will then read the variables
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
-@import "minimal-mistakes"; // main partials
+@import "minimal-mistakes"; // theme partials
 
 // Override CSS with our custom one 
 @import "custom/custom";
@@ -21,3 +21,5 @@ search: false
 @import "custom/hamburger_menu";
 @import "custom/feature_row";
 @import "custom/paragraph_spacing";
+@import "custom/masthead";
+@import "custom/footer";

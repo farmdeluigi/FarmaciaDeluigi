@@ -1,0 +1,13 @@
+/* === Footer === */
+.page__footer {
+  background-color: $footer-background-color !important;
+  color: $base07 !important;
+
+  a {
+    color: $base07 !important;
+
+    &:hover {
+      color: $tertiary-color-light !important;
+    }
+  }
+}
