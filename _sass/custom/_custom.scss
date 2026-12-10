@@ -1,11 +1,6 @@
 /* importing custom variables file also imports default vars */
 @import "variables";
 
-/* Base color HEX preso dal Logo: #228b37 - https:/*paletton.com/#uid=52T0u0kobn5eBvEjOqIrQiKyfdr */
-$link-color: #0f7125;
-$primary-color: #1E6471;
-$footer-background-color: #055a18;
-
 /** Use !important for:
 - Colors (especially links and buttons).
 - Text decorations (underlines...).
@@ -96,8 +91,8 @@ $notice-info-border-color: mix(#000, $info-color, 30%) !default;
         
         &:hover {
             transform: translateY(-2px) scale(1.01);
-            background-color: #00d9ff1a; /* $primary-color with reduced opacity */
-            border: 1px solid #9119198a;
+            /*background-color: #00d9ff1a; /* $primary-color with reduced opacity */
+            border: 1px solid $primary-color;
 
             box-shadow: 0px 4px 14px 2px rgba(0,0,0,0.20);
             -webkit-box-shadow: 0px 4px 14px 2px rgba(0,0,0,0.20);
