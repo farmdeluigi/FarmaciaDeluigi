@@ -74,3 +74,42 @@
     transition: none !important;
   }
 }
+
+/* === Mobile hamburger toggle === */
+.greedy-nav__toggle {
+  .navicon {
+    background: $masthead-link-color !important;
+
+    &:before,
+    &:after {
+      background: $masthead-link-color !important;
+    }
+  }
+
+  &:hover {
+    .navicon {
+      background: $tertiary-color !important;
+
+      &:before,
+      &:after {
+        background: $tertiary-color !important;
+      }
+    }
+  }
+}
+
+/* === Mobile overlay backdrop === */
+.greedy-nav {
+  &::after {
+    backdrop-filter: blur(4px) !important;
+  }
+}
+
+/* === Mobile nav links (hidden-links) === */
+.greedy-nav .hidden-links {
+  background-color: $nav-background-color !important;
+}
+
+.greedy-nav .hidden-links a {
+  color: $masthead-link-color !important;
+}
