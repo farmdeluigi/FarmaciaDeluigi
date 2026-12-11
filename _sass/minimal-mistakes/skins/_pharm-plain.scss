@@ -20,6 +20,13 @@ $info-color:               #28639f !default;
 $focus-color:              #2d8a2d !default;
 $active-color:             mix(#fff, $primary-color, 80%) !default;
 
+$secondary-color:          #6a5a3e !default;
+$secondary-color-dark:     mix(#000, $secondary-color, 20%) !default;
+
+$tertiary-color:           #d4a62a !default;
+$tertiary-color-dark:      mix(#000, $tertiary-color, 15%) !default;
+$tertiary-color-light:     #e8c44a !default;
+
 $yiq-contrasted-dark-default: $text-color !default;
 $yiq-contrasted-light-default: #ffffff !default;
 $yiq-contrasted-threshold: 175 !default;
@@ -37,6 +44,7 @@ $notice-background-mix:    80% !default;
 $code-notice-background-mix: 90% !default;
 
 /* === Navigation === */
+$nav-background-color:     $background-color !default;
 $navicon-link-color:       #2b2a26 !default;
 $nav-icon-color:           #5f5c53 !default;
 $nav-text-color:           #2b2a26 !default;
@@ -76,30 +84,3 @@ $base0c: #3ea395 !default;
 $base0d: #2f75bc !default;
 $base0e: #7246a4 !default;
 $base0f: #c15710 !default;
-
-/* Navigation Bar */
-/*
-.masthead {
-  background-color: mix(#000, $background-color, 10%) !important;
-}
-*/
-
-/* Make nested nav elements transparent so the bgcolor shows through */
-.masthead__inner-wrap {
-  background-color: transparent !important;
-}
-
-.greedy-nav {
-  background-color: transparent !important;
-}
-
-/* White nav text */
-/*
-.site-title,
-.site-logo,
-.masthead__menu-item a,
-.search__toggle,
-.greedy-nav__toggle {
-  color: #fff !important;
-} 
-*/
