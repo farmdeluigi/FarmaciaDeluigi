@@ -75,7 +75,7 @@
   }
 }
 
-/* === Mobile hamburger toggle === */
+/* === Mobile hamburger menu toggle === */
 .greedy-nav__toggle {
   .navicon {
     background: $masthead-link-color !important;
@@ -98,16 +98,34 @@
   }
 }
 
-/* === Mobile overlay backdrop === */
-.greedy-nav {
-  &::after {
-    backdrop-filter: blur(4px) !important;
+/* When open the X menu toggle becomes $primary-color */
+.greedy-nav__toggle.close {
+  .navicon {
+    background: $primary-color !important;
+
+    &:before,
+    &:after {
+      background: $primary-color !important;
+    }
   }
 }
 
-/* === Mobile nav links (hidden-links) === */
+/* === Backdrop overlay (when hamburger menu open) === */
+.greedy-nav {
+  &::after {
+    backdrop-filter: blur(100px) !important;
+  }
+}
+
+/* === Hamburger menu links (hidden-links) === */
 .greedy-nav .hidden-links {
   background-color: $nav-background-color !important;
+  border-color: $nav-background-color !important;
+
+  /* Open menu Triangle pseudoelement matches nav bg */
+  &::before, &::after {
+    border-bottom-color: $nav-background-color !important;
+  }
 }
 
 .greedy-nav .hidden-links a {
