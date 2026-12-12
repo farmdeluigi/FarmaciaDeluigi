@@ -131,3 +131,38 @@
 .greedy-nav .hidden-links a {
   color: $masthead-link-color !important;
 }
+
+.masthead .visible-links .masthead__menu-item .search__toggle {
+  padding: 0;
+  margin: 0;
+  margin-right: 0.8rem;
+  border: none;
+  border-bottom: none !important;
+  background: none;
+  color: $masthead-link-color;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: normal;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 0;
+  height: auto;
+
+  .search-icon {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .search-icon i {
+    display: inline-block;
+    transform: scale(1.3);
+  }
+
+  &:hover {
+    background: none;
+    border-bottom: none !important;
+  }
+}
